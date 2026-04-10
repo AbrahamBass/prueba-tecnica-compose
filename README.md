@@ -8,14 +8,14 @@ Sigue estos pasos para poner en marcha la aplicación:
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone [https://github.com/AbrahamBass/prueba-tecnica-compose.git](https://github.com/AbrahamBass/prueba-tecnica-compose.git)
+    git clone https://github.com/AbrahamBass/prueba-tecnica-compose.git
     cd prueba-tecnica-compose
     ```
 
 2.  **Desplegar con Docker Compose:**
     Asegúrate de tener Docker abierto y ejecuta:
     ```bash
-    docker-compose up --build
+    docker compose up
     ```
 
 3.  **Confirmar el inicio:**
@@ -28,7 +28,6 @@ Sigue estos pasos para poner en marcha la aplicación:
 
 * **Frontend (Angular 16):** [http://localhost:4200](http://localhost:4200)
 * **Backend API (.NET 10):** [http://localhost:8080](http://localhost:8080)
-* **Swagger UI:** [http://localhost:8080/swagger](http://localhost:8080/swagger)
 
 ---
 
@@ -42,4 +41,4 @@ Sigue estos pasos para poner en marcha la aplicación:
 
 Para detener los servicios:
 ```bash
-docker-compose down
+docker compose down
